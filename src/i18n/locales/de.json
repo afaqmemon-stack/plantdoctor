@@ -1,0 +1,129 @@
+{
+  "common": {
+    "appName": "PlantRx",
+    "continue": "Weiter",
+    "skip": "Überspringen",
+    "back": "Zurück",
+    "done": "Fertig",
+    "cancel": "Abbrechen",
+    "comingSoon": "Kommt in einer späteren Phase"
+  },
+  "onboarding": {
+    "hook": {
+      "title": "Ist deine Pflanze krank?",
+      "subtitle": "Finde es in 10 Sekunden heraus.",
+      "body": "Mach ein Foto und erhalte sofort eine Diagnose mit einem Schritt-für-Schritt-Rettungsplan.",
+      "cta": "Los geht's"
+    },
+    "howItWorks": {
+      "title": "So funktioniert's",
+      "step1Title": "Scannen",
+      "step1Body": "Fotografiere die betroffenen Blätter.",
+      "step2Title": "Diagnostizieren",
+      "step2Body": "Wir bestimmen die Art und erkennen Krankheiten, Schädlinge und Pflegefehler.",
+      "step3Title": "Behandeln",
+      "step3Body": "Folge einem einfachen Behandlungsplan, geschrieben für Einsteiger.",
+      "socialProof": "Schließe dich Tausenden an, die ihre Pflanzen zurück ins Leben holen."
+    },
+    "quiz": {
+      "title": "Kurze Frage",
+      "q1": "Wie viele Pflanzen hast du?",
+      "q1a1": "Nur ein paar (1–5)",
+      "q1a2": "Eine wachsende Sammlung (6–15)",
+      "q1a3": "Ein richtiger Dschungel (16+)",
+      "q2": "Was ist dein größtes Pflanzenproblem?",
+      "q2a1": "Gelbe oder braune Blätter",
+      "q2a2": "Schädlinge und Insekten",
+      "q2a3": "Ich weiß nicht genau, wie ich sie pflegen soll",
+      "q2a4": "Meine Pflanzen gehen immer wieder ein"
+    },
+    "notifications": {
+      "title": "Vergiss nie wieder das Gießen",
+      "body": "Erhalte sanfte Erinnerungen zum Gießen und Nachsehen.",
+      "allow": "Erinnerungen aktivieren",
+      "skip": "Vielleicht später"
+    }
+  },
+  "home": {
+    "greeting": "Hallo 👋",
+    "diagnoseCta": "Meine Pflanze diagnostizieren",
+    "identifyCta": "Eine Pflanze bestimmen",
+    "myPlantsSection": "Meine Pflanzen",
+    "emptyPlantsTitle": "Noch keine Pflanzen",
+    "emptyPlantsBody": "Scanne deine erste Pflanze und starte deine Sammlung.",
+    "freeScansLeft_one": "{{count}} kostenloser Scan übrig",
+    "freeScansLeft_other": "{{count}} kostenlose Scans übrig"
+  },
+  "camera": {
+    "title": "Pflanze scannen",
+    "framingGuide": "Fülle den Rahmen mit den betroffenen Blättern",
+    "takePhoto": "Foto aufnehmen",
+    "pickFromLibrary": "Aus Mediathek wählen"
+  },
+  "analyzing": {
+    "message1": "Blätter werden untersucht…",
+    "message2": "Prüfe auf häufige Krankheiten…",
+    "message3": "Behandlungsplan wird erstellt…"
+  },
+  "result": {
+    "title": "Diagnose",
+    "verdictHealthy": "Gesund",
+    "verdictAttention": "Braucht Aufmerksamkeit",
+    "verdictSick": "Krank",
+    "speciesConfidence": "{{confidence}} % Übereinstimmung",
+    "issuesSection": "Das haben wir gefunden",
+    "treatmentSection": "Behandlungsplan",
+    "unlockTreatment": "Vollständigen Behandlungsplan freischalten",
+    "saveToMyPlants": "Zu Meine Pflanzen hinzufügen",
+    "likelihood": "{{percent}} % wahrscheinlich"
+  },
+  "plants": {
+    "title": "Meine Pflanzen",
+    "emptyTitle": "Hier wohnt deine Pflanzenfamilie",
+    "emptyBody": "Jede gespeicherte Pflanze erscheint hier — mit Scan-Verlauf und Pflegeanleitung.",
+    "emptyCta": "Pflanze scannen",
+    "careCard": "Pflegeanleitung",
+    "scanHistory": "Scan-Verlauf"
+  },
+  "paywall": {
+    "headline": "Rette diese Pflanze — und jede danach",
+    "benefit1": "Unbegrenzte Diagnosen",
+    "benefit2": "Vollständige Behandlungspläne",
+    "benefit3": "Pflege-Erinnerungen",
+    "yearlyTitle": "Jährlich",
+    "yearlyBadge": "BESTER PREIS — {{perWeek}}/Woche",
+    "yearlyTrial": "3 Tage kostenlos testen, dann {{price}}/Jahr",
+    "weeklyTitle": "Wöchentlich",
+    "weeklyPrice": "{{price}}/Woche",
+    "cta": "Weiter",
+    "ctaTrial": "Kostenlos testen",
+    "restore": "Käufe wiederherstellen",
+    "terms": "Nutzungsbedingungen",
+    "privacy": "Datenschutzerklärung",
+    "disclosure": "Die Zahlung wird über deine Apple-ID abgerechnet. Das Abo verlängert sich automatisch, wenn es nicht mindestens 24 Stunden vor Ablauf gekündigt wird. Verwalte oder kündige es jederzeit in den Einstellungen."
+  },
+  "settings": {
+    "title": "Einstellungen",
+    "manageSubscription": "Abo verwalten",
+    "restorePurchases": "Käufe wiederherstellen",
+    "language": "Sprache",
+    "privacyPolicy": "Datenschutzerklärung",
+    "termsOfUse": "Nutzungsbedingungen",
+    "support": "Support kontaktieren",
+    "deleteData": "Meine Daten löschen",
+    "deleteDataConfirmTitle": "Alle Daten löschen?",
+    "deleteDataConfirmBody": "Dies entfernt deine gespeicherten Pflanzen und den Scan-Verlauf von diesem Gerät und löscht deinen anonymen Scan-Eintrag von unserem Server. Das kann nicht rückgängig gemacht werden.",
+    "deleteDataConfirm": "Alles löschen",
+    "version": "Version {{version}}"
+  },
+  "tabs": {
+    "scan": "Scannen",
+    "plants": "Meine Pflanzen",
+    "settings": "Einstellungen"
+  },
+  "errors": {
+    "generic": "Etwas ist schiefgelaufen. Bitte versuche es erneut.",
+    "noNetwork": "Keine Internetverbindung. Prüfe dein Netzwerk und versuche es erneut.",
+    "blurryPhoto": "Wir konnten das Foto nicht auswerten. Versuche es erneut mit besserem Licht und einer Nahaufnahme der Blätter."
+  }
+}

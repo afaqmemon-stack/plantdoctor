@@ -1,0 +1,129 @@
+{
+  "common": {
+    "appName": "PlantRx",
+    "continue": "Continua",
+    "skip": "Salta",
+    "back": "Indietro",
+    "done": "Fatto",
+    "cancel": "Annulla",
+    "comingSoon": "In arrivo in una fase successiva"
+  },
+  "onboarding": {
+    "hook": {
+      "title": "La tua pianta è malata?",
+      "subtitle": "Scoprilo in 10 secondi.",
+      "body": "Scatta una foto e ricevi subito una diagnosi con un piano di salvataggio passo dopo passo.",
+      "cta": "Inizia"
+    },
+    "howItWorks": {
+      "title": "Come funziona",
+      "step1Title": "Scansiona",
+      "step1Body": "Fotografa le foglie colpite.",
+      "step2Title": "Diagnostica",
+      "step2Body": "Identifichiamo la specie e individuiamo malattie, parassiti e problemi di cura.",
+      "step3Title": "Cura",
+      "step3Body": "Segui un piano di trattamento semplice, pensato per chi inizia.",
+      "socialProof": "Unisciti a migliaia di persone che stanno riportando in vita le loro piante."
+    },
+    "quiz": {
+      "title": "Domanda veloce",
+      "q1": "Quante piante hai?",
+      "q1a1": "Solo qualcuna (1–5)",
+      "q1a2": "Una collezione in crescita (6–15)",
+      "q1a3": "Una vera giungla (16+)",
+      "q2": "Qual è il tuo problema più grande con le piante?",
+      "q2a1": "Foglie gialle o marroni",
+      "q2a2": "Parassiti e insetti",
+      "q2a3": "Non so bene come prendermene cura",
+      "q2a4": "Le mie piante muoiono sempre"
+    },
+    "notifications": {
+      "title": "Non dimenticare mai un'annaffiatura",
+      "body": "Ricevi promemoria gentili per annaffiare e controllare le tue piante.",
+      "allow": "Attiva i promemoria",
+      "skip": "Forse più tardi"
+    }
+  },
+  "home": {
+    "greeting": "Ciao 👋",
+    "diagnoseCta": "Diagnostica la mia pianta",
+    "identifyCta": "Identifica una pianta",
+    "myPlantsSection": "Le mie piante",
+    "emptyPlantsTitle": "Ancora nessuna pianta",
+    "emptyPlantsBody": "Scansiona la tua prima pianta per iniziare la collezione.",
+    "freeScansLeft_one": "{{count}} scansione gratuita rimasta",
+    "freeScansLeft_other": "{{count}} scansioni gratuite rimaste"
+  },
+  "camera": {
+    "title": "Scansiona la tua pianta",
+    "framingGuide": "Riempi l'inquadratura con le foglie colpite",
+    "takePhoto": "Scatta foto",
+    "pickFromLibrary": "Scegli dalla libreria"
+  },
+  "analyzing": {
+    "message1": "Esame delle foglie…",
+    "message2": "Ricerca di malattie comuni…",
+    "message3": "Preparazione del piano di trattamento…"
+  },
+  "result": {
+    "title": "Diagnosi",
+    "verdictHealthy": "Sana",
+    "verdictAttention": "Da tenere d'occhio",
+    "verdictSick": "Malata",
+    "speciesConfidence": "{{confidence}}% di corrispondenza",
+    "issuesSection": "Cosa abbiamo trovato",
+    "treatmentSection": "Piano di trattamento",
+    "unlockTreatment": "Sblocca il piano di trattamento completo",
+    "saveToMyPlants": "Salva in Le mie piante",
+    "likelihood": "{{percent}}% di probabilità"
+  },
+  "plants": {
+    "title": "Le mie piante",
+    "emptyTitle": "Qui vive la tua famiglia di piante",
+    "emptyBody": "Ogni pianta salvata appare in questo spazio, con la cronologia delle scansioni e la guida alla cura.",
+    "emptyCta": "Scansiona una pianta",
+    "careCard": "Guida alla cura",
+    "scanHistory": "Cronologia scansioni"
+  },
+  "paywall": {
+    "headline": "Salva questa pianta — e tutte quelle dopo",
+    "benefit1": "Diagnosi illimitate",
+    "benefit2": "Piani di trattamento completi",
+    "benefit3": "Promemoria di cura",
+    "yearlyTitle": "Annuale",
+    "yearlyBadge": "MIGLIOR PREZZO — {{perWeek}}/settimana",
+    "yearlyTrial": "3 giorni di prova gratuita, poi {{price}}/anno",
+    "weeklyTitle": "Settimanale",
+    "weeklyPrice": "{{price}}/settimana",
+    "cta": "Continua",
+    "ctaTrial": "Inizia la prova gratuita",
+    "restore": "Ripristina acquisti",
+    "terms": "Termini di utilizzo",
+    "privacy": "Informativa sulla privacy",
+    "disclosure": "Il pagamento viene addebitato sul tuo ID Apple. L'abbonamento si rinnova automaticamente se non viene annullato almeno 24 ore prima della fine del periodo. Gestisci o annulla in qualsiasi momento dalle Impostazioni."
+  },
+  "settings": {
+    "title": "Impostazioni",
+    "manageSubscription": "Gestisci abbonamento",
+    "restorePurchases": "Ripristina acquisti",
+    "language": "Lingua",
+    "privacyPolicy": "Informativa sulla privacy",
+    "termsOfUse": "Termini di utilizzo",
+    "support": "Contatta l'assistenza",
+    "deleteData": "Elimina i miei dati",
+    "deleteDataConfirmTitle": "Eliminare tutti i dati?",
+    "deleteDataConfirmBody": "Questa azione rimuove le piante salvate e la cronologia delle scansioni da questo dispositivo ed elimina il tuo record anonimo di scansioni dal nostro server. Non può essere annullata.",
+    "deleteDataConfirm": "Elimina tutto",
+    "version": "Versione {{version}}"
+  },
+  "tabs": {
+    "scan": "Scansiona",
+    "plants": "Le mie piante",
+    "settings": "Impostazioni"
+  },
+  "errors": {
+    "generic": "Qualcosa è andato storto. Riprova.",
+    "noNetwork": "Nessuna connessione a internet. Controlla la rete e riprova.",
+    "blurryPhoto": "Non siamo riusciti a leggere quella foto. Riprova con più luce e un primo piano delle foglie."
+  }
+}

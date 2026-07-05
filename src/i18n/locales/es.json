@@ -1,0 +1,129 @@
+{
+  "common": {
+    "appName": "PlantRx",
+    "continue": "Continuar",
+    "skip": "Omitir",
+    "back": "Atrás",
+    "done": "Listo",
+    "cancel": "Cancelar",
+    "comingSoon": "Disponible en una fase posterior"
+  },
+  "onboarding": {
+    "hook": {
+      "title": "¿Tu planta está enferma?",
+      "subtitle": "Descúbrelo en 10 segundos.",
+      "body": "Haz una foto y recibe un diagnóstico instantáneo con un plan de rescate paso a paso.",
+      "cta": "Empezar"
+    },
+    "howItWorks": {
+      "title": "Cómo funciona",
+      "step1Title": "Escanea",
+      "step1Body": "Fotografía las hojas afectadas.",
+      "step2Title": "Diagnostica",
+      "step2Body": "Identificamos la especie y detectamos enfermedades, plagas y problemas de cuidado.",
+      "step3Title": "Trata",
+      "step3Body": "Sigue un plan de tratamiento sencillo, pensado para principiantes.",
+      "socialProof": "Únete a miles de personas que están devolviendo la vida a sus plantas."
+    },
+    "quiz": {
+      "title": "Pregunta rápida",
+      "q1": "¿Cuántas plantas tienes?",
+      "q1a1": "Solo unas pocas (1–5)",
+      "q1a2": "Una colección creciente (6–15)",
+      "q1a3": "Una auténtica jungla (16+)",
+      "q2": "¿Cuál es tu mayor problema con las plantas?",
+      "q2a1": "Hojas amarillas o marrones",
+      "q2a2": "Plagas e insectos",
+      "q2a3": "No sé bien cómo cuidarlas",
+      "q2a4": "Mis plantas siempre se mueren"
+    },
+    "notifications": {
+      "title": "No olvides ningún riego",
+      "body": "Recibe recordatorios suaves para regar y revisar tus plantas.",
+      "allow": "Activar recordatorios",
+      "skip": "Quizás más tarde"
+    }
+  },
+  "home": {
+    "greeting": "Hola 👋",
+    "diagnoseCta": "Diagnosticar mi planta",
+    "identifyCta": "Identificar una planta",
+    "myPlantsSection": "Mis plantas",
+    "emptyPlantsTitle": "Aún no hay plantas",
+    "emptyPlantsBody": "Escanea tu primera planta para empezar tu colección.",
+    "freeScansLeft_one": "{{count}} escaneo gratis restante",
+    "freeScansLeft_other": "{{count}} escaneos gratis restantes"
+  },
+  "camera": {
+    "title": "Escanea tu planta",
+    "framingGuide": "Llena el encuadre con las hojas afectadas",
+    "takePhoto": "Hacer foto",
+    "pickFromLibrary": "Elegir de la galería"
+  },
+  "analyzing": {
+    "message1": "Examinando las hojas…",
+    "message2": "Buscando enfermedades comunes…",
+    "message3": "Preparando el plan de tratamiento…"
+  },
+  "result": {
+    "title": "Diagnóstico",
+    "verdictHealthy": "Sana",
+    "verdictAttention": "Necesita atención",
+    "verdictSick": "Enferma",
+    "speciesConfidence": "{{confidence}}% de coincidencia",
+    "issuesSection": "Lo que encontramos",
+    "treatmentSection": "Plan de tratamiento",
+    "unlockTreatment": "Desbloquear plan de tratamiento completo",
+    "saveToMyPlants": "Guardar en Mis plantas",
+    "likelihood": "{{percent}}% de probabilidad"
+  },
+  "plants": {
+    "title": "Mis plantas",
+    "emptyTitle": "Aquí vive tu familia de plantas",
+    "emptyBody": "Cada planta que guardes aparecerá en este espacio, con su historial de escaneos y su guía de cuidados.",
+    "emptyCta": "Escanear una planta",
+    "careCard": "Guía de cuidados",
+    "scanHistory": "Historial de escaneos"
+  },
+  "paywall": {
+    "headline": "Salva esta planta — y todas las que vengan después",
+    "benefit1": "Diagnósticos ilimitados",
+    "benefit2": "Planes de tratamiento completos",
+    "benefit3": "Recordatorios de cuidados",
+    "yearlyTitle": "Anual",
+    "yearlyBadge": "MEJOR PRECIO — {{perWeek}}/semana",
+    "yearlyTrial": "3 días de prueba gratis, luego {{price}}/año",
+    "weeklyTitle": "Semanal",
+    "weeklyPrice": "{{price}}/semana",
+    "cta": "Continuar",
+    "ctaTrial": "Empezar mi prueba gratis",
+    "restore": "Restaurar compras",
+    "terms": "Condiciones de uso",
+    "privacy": "Política de privacidad",
+    "disclosure": "El pago se carga a tu ID de Apple. La suscripción se renueva automáticamente salvo que se cancele al menos 24 horas antes del final del período. Gestiona o cancela en cualquier momento desde Ajustes."
+  },
+  "settings": {
+    "title": "Ajustes",
+    "manageSubscription": "Gestionar suscripción",
+    "restorePurchases": "Restaurar compras",
+    "language": "Idioma",
+    "privacyPolicy": "Política de privacidad",
+    "termsOfUse": "Condiciones de uso",
+    "support": "Contactar con soporte",
+    "deleteData": "Eliminar mis datos",
+    "deleteDataConfirmTitle": "¿Eliminar todos los datos?",
+    "deleteDataConfirmBody": "Esto elimina tus plantas guardadas y tu historial de escaneos de este dispositivo, y borra tu registro anónimo de escaneos de nuestro servidor. No se puede deshacer.",
+    "deleteDataConfirm": "Eliminar todo",
+    "version": "Versión {{version}}"
+  },
+  "tabs": {
+    "scan": "Escanear",
+    "plants": "Mis plantas",
+    "settings": "Ajustes"
+  },
+  "errors": {
+    "generic": "Algo salió mal. Inténtalo de nuevo.",
+    "noNetwork": "Sin conexión a internet. Comprueba tu red e inténtalo de nuevo.",
+    "blurryPhoto": "No pudimos leer esa foto. Inténtalo de nuevo con mejor luz y un primer plano de las hojas."
+  }
+}

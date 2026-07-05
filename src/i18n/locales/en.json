@@ -1,0 +1,129 @@
+{
+  "common": {
+    "appName": "PlantRx",
+    "continue": "Continue",
+    "skip": "Skip",
+    "back": "Back",
+    "done": "Done",
+    "cancel": "Cancel",
+    "comingSoon": "Coming in a later phase"
+  },
+  "onboarding": {
+    "hook": {
+      "title": "Is your plant sick?",
+      "subtitle": "Find out in 10 seconds.",
+      "body": "Snap a photo and get an instant diagnosis with a step-by-step rescue plan.",
+      "cta": "Get started"
+    },
+    "howItWorks": {
+      "title": "How it works",
+      "step1Title": "Scan",
+      "step1Body": "Photograph the affected leaves.",
+      "step2Title": "Diagnose",
+      "step2Body": "We identify the species and spot diseases, pests and care problems.",
+      "step3Title": "Treat",
+      "step3Body": "Follow a simple treatment plan written for beginners.",
+      "socialProof": "Join thousands of plant owners bringing their plants back to life."
+    },
+    "quiz": {
+      "title": "Quick question",
+      "q1": "How many plants do you have?",
+      "q1a1": "Just a few (1–5)",
+      "q1a2": "A growing collection (6–15)",
+      "q1a3": "A full jungle (16+)",
+      "q2": "What's your biggest plant problem?",
+      "q2a1": "Yellow or brown leaves",
+      "q2a2": "Pests and bugs",
+      "q2a3": "Not sure how to care for it",
+      "q2a4": "My plants keep dying"
+    },
+    "notifications": {
+      "title": "Never forget a watering",
+      "body": "Get gentle reminders to water and check on your plants.",
+      "allow": "Turn on reminders",
+      "skip": "Maybe later"
+    }
+  },
+  "home": {
+    "greeting": "Hi there 👋",
+    "diagnoseCta": "Diagnose my plant",
+    "identifyCta": "Identify a plant",
+    "myPlantsSection": "My plants",
+    "emptyPlantsTitle": "No plants yet",
+    "emptyPlantsBody": "Scan your first plant to start your collection.",
+    "freeScansLeft_one": "{{count}} free scan left",
+    "freeScansLeft_other": "{{count}} free scans left"
+  },
+  "camera": {
+    "title": "Scan your plant",
+    "framingGuide": "Fill the frame with the affected leaves",
+    "takePhoto": "Take photo",
+    "pickFromLibrary": "Choose from library"
+  },
+  "analyzing": {
+    "message1": "Examining leaves…",
+    "message2": "Checking for common diseases…",
+    "message3": "Preparing treatment plan…"
+  },
+  "result": {
+    "title": "Diagnosis",
+    "verdictHealthy": "Healthy",
+    "verdictAttention": "Needs attention",
+    "verdictSick": "Sick",
+    "speciesConfidence": "{{confidence}}% match",
+    "issuesSection": "What we found",
+    "treatmentSection": "Treatment plan",
+    "unlockTreatment": "Unlock full treatment plan",
+    "saveToMyPlants": "Save to My Plants",
+    "likelihood": "{{percent}}% likely"
+  },
+  "plants": {
+    "title": "My Plants",
+    "emptyTitle": "Your plant family lives here",
+    "emptyBody": "Every plant you save shows up in this space, with its scan history and care guide.",
+    "emptyCta": "Scan a plant",
+    "careCard": "Care guide",
+    "scanHistory": "Scan history"
+  },
+  "paywall": {
+    "headline": "Save this plant — and every plant after it",
+    "benefit1": "Unlimited diagnoses",
+    "benefit2": "Full treatment plans",
+    "benefit3": "Care reminders",
+    "yearlyTitle": "Yearly",
+    "yearlyBadge": "BEST VALUE — {{perWeek}}/week",
+    "yearlyTrial": "3-day free trial, then {{price}}/year",
+    "weeklyTitle": "Weekly",
+    "weeklyPrice": "{{price}}/week",
+    "cta": "Continue",
+    "ctaTrial": "Start my free trial",
+    "restore": "Restore purchases",
+    "terms": "Terms of Use",
+    "privacy": "Privacy Policy",
+    "disclosure": "Payment is charged to your Apple ID. Subscription renews automatically unless cancelled at least 24 hours before the end of the period. Manage or cancel anytime in Settings."
+  },
+  "settings": {
+    "title": "Settings",
+    "manageSubscription": "Manage subscription",
+    "restorePurchases": "Restore purchases",
+    "language": "Language",
+    "privacyPolicy": "Privacy Policy",
+    "termsOfUse": "Terms of Use",
+    "support": "Contact support",
+    "deleteData": "Delete my data",
+    "deleteDataConfirmTitle": "Delete all data?",
+    "deleteDataConfirmBody": "This removes your saved plants and scan history from this device and deletes your anonymous scan record from our server. This cannot be undone.",
+    "deleteDataConfirm": "Delete everything",
+    "version": "Version {{version}}"
+  },
+  "tabs": {
+    "scan": "Scan",
+    "plants": "My Plants",
+    "settings": "Settings"
+  },
+  "errors": {
+    "generic": "Something went wrong. Please try again.",
+    "noNetwork": "No internet connection. Check your network and try again.",
+    "blurryPhoto": "We couldn't read that photo. Try again with better lighting and a closer shot of the leaves."
+  }
+}

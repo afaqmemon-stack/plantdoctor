@@ -1,0 +1,129 @@
+{
+  "common": {
+    "appName": "PlantRx",
+    "continue": "Continuer",
+    "skip": "Passer",
+    "back": "Retour",
+    "done": "Terminé",
+    "cancel": "Annuler",
+    "comingSoon": "Disponible dans une phase ultérieure"
+  },
+  "onboarding": {
+    "hook": {
+      "title": "Votre plante est-elle malade ?",
+      "subtitle": "Découvrez-le en 10 secondes.",
+      "body": "Prenez une photo et obtenez un diagnostic instantané avec un plan de sauvetage étape par étape.",
+      "cta": "Commencer"
+    },
+    "howItWorks": {
+      "title": "Comment ça marche",
+      "step1Title": "Scannez",
+      "step1Body": "Photographiez les feuilles atteintes.",
+      "step2Title": "Diagnostiquez",
+      "step2Body": "Nous identifions l'espèce et repérons maladies, parasites et erreurs d'entretien.",
+      "step3Title": "Soignez",
+      "step3Body": "Suivez un plan de traitement simple, pensé pour les débutants.",
+      "socialProof": "Rejoignez des milliers de personnes qui redonnent vie à leurs plantes."
+    },
+    "quiz": {
+      "title": "Question rapide",
+      "q1": "Combien de plantes avez-vous ?",
+      "q1a1": "Quelques-unes (1–5)",
+      "q1a2": "Une collection grandissante (6–15)",
+      "q1a3": "Une vraie jungle (16+)",
+      "q2": "Quel est votre plus gros problème de plantes ?",
+      "q2a1": "Feuilles jaunes ou brunes",
+      "q2a2": "Parasites et insectes",
+      "q2a3": "Je ne sais pas trop comment m'en occuper",
+      "q2a4": "Mes plantes meurent tout le temps"
+    },
+    "notifications": {
+      "title": "N'oubliez plus jamais un arrosage",
+      "body": "Recevez de petits rappels pour arroser et surveiller vos plantes.",
+      "allow": "Activer les rappels",
+      "skip": "Peut-être plus tard"
+    }
+  },
+  "home": {
+    "greeting": "Bonjour 👋",
+    "diagnoseCta": "Diagnostiquer ma plante",
+    "identifyCta": "Identifier une plante",
+    "myPlantsSection": "Mes plantes",
+    "emptyPlantsTitle": "Pas encore de plantes",
+    "emptyPlantsBody": "Scannez votre première plante pour démarrer votre collection.",
+    "freeScansLeft_one": "{{count}} scan gratuit restant",
+    "freeScansLeft_other": "{{count}} scans gratuits restants"
+  },
+  "camera": {
+    "title": "Scannez votre plante",
+    "framingGuide": "Remplissez le cadre avec les feuilles atteintes",
+    "takePhoto": "Prendre une photo",
+    "pickFromLibrary": "Choisir dans la photothèque"
+  },
+  "analyzing": {
+    "message1": "Examen des feuilles…",
+    "message2": "Recherche de maladies courantes…",
+    "message3": "Préparation du plan de traitement…"
+  },
+  "result": {
+    "title": "Diagnostic",
+    "verdictHealthy": "En bonne santé",
+    "verdictAttention": "À surveiller",
+    "verdictSick": "Malade",
+    "speciesConfidence": "{{confidence}} % de correspondance",
+    "issuesSection": "Ce que nous avons trouvé",
+    "treatmentSection": "Plan de traitement",
+    "unlockTreatment": "Débloquer le plan de traitement complet",
+    "saveToMyPlants": "Ajouter à Mes plantes",
+    "likelihood": "{{percent}} % de probabilité"
+  },
+  "plants": {
+    "title": "Mes plantes",
+    "emptyTitle": "Votre famille de plantes vit ici",
+    "emptyBody": "Chaque plante enregistrée apparaît ici, avec son historique de scans et son guide d'entretien.",
+    "emptyCta": "Scanner une plante",
+    "careCard": "Guide d'entretien",
+    "scanHistory": "Historique des scans"
+  },
+  "paywall": {
+    "headline": "Sauvez cette plante — et toutes les suivantes",
+    "benefit1": "Diagnostics illimités",
+    "benefit2": "Plans de traitement complets",
+    "benefit3": "Rappels d'entretien",
+    "yearlyTitle": "Annuel",
+    "yearlyBadge": "MEILLEURE OFFRE — {{perWeek}}/semaine",
+    "yearlyTrial": "3 jours d'essai gratuit, puis {{price}}/an",
+    "weeklyTitle": "Hebdomadaire",
+    "weeklyPrice": "{{price}}/semaine",
+    "cta": "Continuer",
+    "ctaTrial": "Commencer mon essai gratuit",
+    "restore": "Restaurer les achats",
+    "terms": "Conditions d'utilisation",
+    "privacy": "Politique de confidentialité",
+    "disclosure": "Le paiement est débité de votre identifiant Apple. L'abonnement se renouvelle automatiquement sauf annulation au moins 24 heures avant la fin de la période. Gérez ou annulez à tout moment dans Réglages."
+  },
+  "settings": {
+    "title": "Réglages",
+    "manageSubscription": "Gérer l'abonnement",
+    "restorePurchases": "Restaurer les achats",
+    "language": "Langue",
+    "privacyPolicy": "Politique de confidentialité",
+    "termsOfUse": "Conditions d'utilisation",
+    "support": "Contacter le support",
+    "deleteData": "Supprimer mes données",
+    "deleteDataConfirmTitle": "Supprimer toutes les données ?",
+    "deleteDataConfirmBody": "Cela supprime vos plantes enregistrées et votre historique de scans de cet appareil, ainsi que votre enregistrement anonyme de scans sur notre serveur. Cette action est irréversible.",
+    "deleteDataConfirm": "Tout supprimer",
+    "version": "Version {{version}}"
+  },
+  "tabs": {
+    "scan": "Scanner",
+    "plants": "Mes plantes",
+    "settings": "Réglages"
+  },
+  "errors": {
+    "generic": "Un problème est survenu. Veuillez réessayer.",
+    "noNetwork": "Pas de connexion Internet. Vérifiez votre réseau et réessayez.",
+    "blurryPhoto": "Impossible d'analyser cette photo. Réessayez avec plus de lumière et un gros plan des feuilles."
+  }
+}
