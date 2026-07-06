@@ -58,7 +58,11 @@
     "title": "Scansiona la tua pianta",
     "framingGuide": "Riempi l'inquadratura con le foglie colpite",
     "takePhoto": "Scatta foto",
-    "pickFromLibrary": "Scegli dalla libreria"
+    "pickFromLibrary": "Scegli dalla libreria",
+    "permissionTitle": "Accesso alla fotocamera necessario",
+    "permissionBody": "{{appName}} ha bisogno della fotocamera per fotografare la tua pianta. Puoi anche scegliere una foto dalla libreria.",
+    "openSettings": "Apri Impostazioni",
+    "processing": "Preparazione della foto…"
   },
   "analyzing": {
     "message1": "Esame delle foglie…",

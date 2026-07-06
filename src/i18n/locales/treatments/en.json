@@ -1,0 +1,462 @@
+{
+  "overwatering": {
+    "name": "Overwatering",
+    "explanation": "The roots are getting more water than they can use, so they can't breathe. This shows up as yellowing, drooping leaves and soggy soil.",
+    "steps": [
+      "Stop watering now and let the top 5 cm (2 in) of soil dry out completely.",
+      "Empty the saucer under the pot so the roots aren't sitting in water.",
+      "Move the plant somewhere with bright, indirect light and good airflow to help the soil dry.",
+      "From now on, water only when the top of the soil feels dry to your finger.",
+      "If the soil stays wet for more than a week, repot into fresh, dry potting mix and check the roots for rot (brown, mushy, smelly)."
+    ]
+  },
+  "underwatering": {
+    "name": "Underwatering",
+    "explanation": "The plant isn't getting enough water. Leaves go crispy, curl at the edges, or droop, and the soil pulls away from the pot.",
+    "steps": [
+      "Water slowly and deeply until water runs out of the drainage hole.",
+      "If the soil repels water, stand the pot in a bowl of water for 20–30 minutes so it can soak from below.",
+      "Trim off fully brown, crispy leaves — they won't recover.",
+      "Check the soil every few days and water whenever the top 2–3 cm (1 in) feels dry.",
+      "Keep the plant away from radiators and heat vents, which dry soil fast."
+    ]
+  },
+  "root-rot": {
+    "name": "Root rot",
+    "explanation": "Fungi have attacked roots that sat in wet soil. Rotten roots are brown, soft and smelly, and the plant wilts even though the soil is moist.",
+    "steps": [
+      "Take the plant out of its pot and gently wash the soil off the roots.",
+      "Cut away every brown, mushy root with clean scissors — healthy roots are firm and pale.",
+      "Repot into a clean pot with fresh, fast-draining potting mix. Make sure the pot has a drainage hole.",
+      "Water lightly, then wait until the top of the soil is dry before watering again.",
+      "If more than half the roots were rotten, also trim back some leaves so the smaller root system can keep up."
+    ]
+  },
+  "poor-drainage": {
+    "name": "Poor drainage",
+    "explanation": "Water can't escape the pot or the soil is packed too tight, so the roots sit in a swamp even with normal watering.",
+    "steps": [
+      "Check the pot has at least one drainage hole — if not, repot into one that does.",
+      "Repot using a light, airy potting mix; add perlite or bark to loosen heavy soil.",
+      "Never let the pot stand in a saucer full of water — empty it after each watering.",
+      "Water less often and check the soil moisture with your finger before each watering."
+    ]
+  },
+  "fertilizer-burn": {
+    "name": "Fertilizer burn",
+    "explanation": "Too much fertilizer has built up salts in the soil, scorching the roots. Leaf tips and edges turn brown and crispy, sometimes with a white crust on the soil.",
+    "steps": [
+      "Stop fertilizing immediately.",
+      "Flush the pot: slowly pour water through the soil for a few minutes and let it drain fully. Repeat twice.",
+      "Scrape off any white crust on the soil surface.",
+      "Wait at least 6–8 weeks before fertilizing again, then use half the dose on the product label."
+    ]
+  },
+  "nutrient-deficiency": {
+    "name": "Nutrient deficiency",
+    "explanation": "The plant is missing nutrients it needs. The classic sign is pale or yellowing leaves (often between the veins) and slow, weak growth.",
+    "steps": [
+      "Feed with a balanced liquid houseplant fertilizer — follow the product label for amount and frequency.",
+      "If the plant has been in the same soil for over 2 years, repot with fresh potting mix, which brings its own nutrients.",
+      "Make sure the plant gets enough light — without light it can't use nutrients at all.",
+      "Be patient: new growth will look healthy first; old damaged leaves may not fully recover."
+    ]
+  },
+  "edema": {
+    "name": "Edema (water blisters)",
+    "explanation": "The plant absorbed water faster than it could use it, bursting some cells. You see small blisters, bumps or corky spots on the undersides of leaves. Not contagious.",
+    "steps": [
+      "Water less often, especially in cool or cloudy weather.",
+      "Improve airflow around the plant so leaves dry faster.",
+      "Give the plant more light if possible.",
+      "Affected leaves won't heal, but new growth will be clean once watering is balanced."
+    ]
+  },
+  "leaf-scorch": {
+    "name": "Sunburn / leaf scorch",
+    "explanation": "Too much direct sun or heat has burned the leaves, leaving pale, bleached or brown papery patches — usually on the side facing the window.",
+    "steps": [
+      "Move the plant out of direct midday sun, or hang a sheer curtain between it and the window.",
+      "Trim off badly scorched leaves; lightly damaged ones can stay.",
+      "Never move a plant from shade into full sun in one step — acclimate it over 1–2 weeks.",
+      "Check the soil more often in bright spots: sun-stressed plants dry out faster."
+    ]
+  },
+  "low-light": {
+    "name": "Not enough light",
+    "explanation": "The plant is starving for light: long stretched stems, small pale leaves, leaning hard toward the window, and little or no new growth.",
+    "steps": [
+      "Move the plant closer to a bright window (within 1–2 m / 3–6 ft).",
+      "Rotate the pot a quarter turn every week so it grows evenly.",
+      "Dust the leaves gently — dust blocks a surprising amount of light.",
+      "In dark rooms or winter, consider a simple full-spectrum grow light for 8–12 hours a day."
+    ]
+  },
+  "low-humidity": {
+    "name": "Low humidity",
+    "explanation": "The air is too dry for this plant. Leaf tips and edges turn brown and crispy even though the soil moisture is fine.",
+    "steps": [
+      "Group plants together — they raise each other's humidity.",
+      "Place the pot on a tray of pebbles with water just below the pebble tops.",
+      "Keep the plant away from radiators, heaters and air-conditioning drafts.",
+      "For humidity-loving plants (calatheas, ferns), a small room humidifier is the most reliable fix."
+    ]
+  },
+  "cold-damage": {
+    "name": "Cold damage",
+    "explanation": "Cold air or frost has injured the plant. Leaves look water-soaked, limp, blackened or translucent, often overnight.",
+    "steps": [
+      "Move the plant to a spot above 15 °C (59 °F), away from cold windows and drafts.",
+      "Don't cut anything for a few days — wait to see what recovers.",
+      "Then trim off clearly dead, blackened parts with clean scissors.",
+      "Water sparingly while the plant recovers; damaged plants use less water.",
+      "In winter, keep leaves from touching cold window glass."
+    ]
+  },
+  "heat-stress": {
+    "name": "Heat stress",
+    "explanation": "Sustained high heat is wilting the plant faster than it can drink. Leaves droop in the afternoon, curl, or drop.",
+    "steps": [
+      "Move the plant away from heat sources and out of hot afternoon sun.",
+      "Water deeply in the morning so the plant faces the heat fully hydrated.",
+      "Increase airflow — open a window or use a gentle fan (not blowing directly on the plant).",
+      "Hold off on fertilizing until temperatures normalize."
+    ]
+  },
+  "transplant-shock": {
+    "name": "Transplant shock",
+    "explanation": "The plant is stressed from being repotted or moved. Drooping and a few dropped leaves in the first 1–2 weeks are normal.",
+    "steps": [
+      "Put the plant in bright, indirect light — no direct sun while it recovers.",
+      "Keep the soil lightly moist, not wet.",
+      "Don't fertilize for 4–6 weeks; the roots are too sensitive.",
+      "Resist moving it around again — stability is what it needs most now."
+    ]
+  },
+  "rootbound": {
+    "name": "Rootbound",
+    "explanation": "The roots have filled the pot completely and have nowhere to grow. Water runs straight through, the plant dries out fast, and roots may circle the surface or poke out of the drainage hole.",
+    "steps": [
+      "Choose a new pot 2–5 cm (1–2 in) wider than the current one.",
+      "Slide the plant out and gently loosen the outer roots with your fingers.",
+      "If roots circle the bottom tightly, make a few shallow vertical cuts to encourage new outward growth.",
+      "Repot with fresh potting mix and water thoroughly."
+    ]
+  },
+  "powdery-mildew": {
+    "name": "Powdery mildew",
+    "explanation": "A fungal disease that looks like white or gray flour dusted on leaves and stems. It thrives in still, humid air.",
+    "steps": [
+      "Remove the worst-affected leaves and throw them in the trash — not the compost.",
+      "Improve airflow: space plants out and avoid crowding.",
+      "Water the soil, not the leaves, and water in the morning.",
+      "If it keeps spreading, consider a commercial fungicide labeled for powdery mildew — follow the product label.",
+      "Wipe down the spot where the plant stood before returning it."
+    ]
+  },
+  "downy-mildew": {
+    "name": "Downy mildew",
+    "explanation": "A mildew-like disease causing yellow patches on top of leaves with gray or purple fuzz underneath. It loves cool, damp conditions.",
+    "steps": [
+      "Remove and trash affected leaves promptly.",
+      "Keep the foliage dry — water at the base of the plant only.",
+      "Increase airflow and light around the plant.",
+      "If it persists, consider a commercial fungicide labeled for downy mildew — follow the product label."
+    ]
+  },
+  "gray-mold": {
+    "name": "Gray mold (botrytis)",
+    "explanation": "Fuzzy gray-brown mold on leaves, stems or flowers, often starting on dead or damaged tissue in damp, still air.",
+    "steps": [
+      "Cut away all moldy and dead plant material with clean scissors and trash it.",
+      "Remove fallen leaves and debris from the soil surface.",
+      "Improve airflow and reduce humidity around the plant.",
+      "Avoid wetting leaves and flowers when watering.",
+      "If it returns, consider a commercial fungicide labeled for botrytis — follow the product label."
+    ]
+  },
+  "black-spot": {
+    "name": "Black spot",
+    "explanation": "A fungal disease (common on roses) causing round black spots with yellowing around them; affected leaves drop early.",
+    "steps": [
+      "Remove spotted leaves, including any that fell on the soil, and trash them.",
+      "Water at the base — wet leaves spread the spores.",
+      "Improve airflow through pruning crowded stems.",
+      "Consider a commercial fungicide labeled for black spot — follow the product label — repeating as the label directs."
+    ]
+  },
+  "shot-hole": {
+    "name": "Shot hole disease",
+    "explanation": "A fungal disease that makes small brown spots which dry up and fall out, leaving neat round holes as if the leaf was shot.",
+    "steps": [
+      "Remove and trash affected leaves and any fallen debris.",
+      "Keep leaves dry when watering.",
+      "Prune for better airflow.",
+      "If severe, consider a commercial copper-based fungicide — follow the product label."
+    ]
+  },
+  "anthracnose": {
+    "name": "Anthracnose",
+    "explanation": "A group of fungal diseases causing dark, sunken spots or blotches on leaves and stems, often along the veins or leaf edges.",
+    "steps": [
+      "Cut off affected leaves and stems with clean scissors; disinfect the blades afterwards.",
+      "Trash the removed material — don't compost it.",
+      "Avoid overhead watering and improve airflow.",
+      "Consider a commercial fungicide labeled for anthracnose — follow the product label."
+    ]
+  },
+  "rust": {
+    "name": "Rust",
+    "explanation": "A fungal disease forming orange, yellow or brown powdery pustules, usually on the undersides of leaves.",
+    "steps": [
+      "Remove and trash affected leaves as soon as you spot them.",
+      "Don't wet the foliage; water at the base.",
+      "Space plants for airflow and give them plenty of light.",
+      "If it spreads, consider a commercial fungicide labeled for rust — follow the product label."
+    ]
+  },
+  "fungal-leaf-spot": {
+    "name": "Fungal leaf spot",
+    "explanation": "Various fungi cause brown, black or tan spots, sometimes with yellow halos. Spots may grow and merge if conditions stay damp.",
+    "steps": [
+      "Remove affected leaves and clean up any fallen ones.",
+      "Keep leaves dry: water the soil directly and avoid misting.",
+      "Give the plant more airflow and light.",
+      "If new spots keep appearing, consider a commercial fungicide labeled for leaf spot — follow the product label."
+    ]
+  },
+  "blight": {
+    "name": "Blight",
+    "explanation": "A fast-moving fungal disease causing large brown or black dying patches on leaves and stems, often in warm, wet weather.",
+    "steps": [
+      "Remove and trash all affected parts immediately — blight spreads fast.",
+      "Keep foliage as dry as possible; water at the base in the morning.",
+      "Don't handle plants when they're wet.",
+      "Consider a commercial fungicide labeled for blight — follow the product label.",
+      "For badly infected vegetable plants, removing the whole plant protects its neighbors."
+    ]
+  },
+  "canker": {
+    "name": "Canker",
+    "explanation": "Sunken, discolored, sometimes cracked or oozing patches on stems, branches or trunk where a fungus or bacterium has invaded through a wound.",
+    "steps": [
+      "Prune off affected stems well below the canker, cutting into healthy wood.",
+      "Disinfect your pruners with rubbing alcohol between every cut.",
+      "Trash the removed wood.",
+      "Avoid wounding the plant, and keep it watered and fed so it can defend itself.",
+      "Seal larger cuts only if recommended for your specific plant."
+    ]
+  },
+  "verticillium-wilt": {
+    "name": "Verticillium wilt",
+    "explanation": "A soil fungus that clogs the plant's water pipes. Branches wilt one side at a time and leaves yellow and drop; it cannot be cured, only managed.",
+    "steps": [
+      "Prune out dead and wilting branches; disinfect tools between cuts.",
+      "Water deeply and regularly — a stressed plant declines faster.",
+      "Feed lightly with a balanced fertilizer to support new growth.",
+      "Don't replant a susceptible plant in the same soil; the fungus persists for years.",
+      "For potted plants, repot into fresh sterile mix and a cleaned pot."
+    ]
+  },
+  "fusarium-wilt": {
+    "name": "Fusarium wilt",
+    "explanation": "A soil fungus that blocks the plant's water transport. Leaves yellow and wilt, often starting on one side or on lower leaves, even with moist soil.",
+    "steps": [
+      "Isolate the plant from your other plants.",
+      "Remove affected leaves and trash them; disinfect tools afterwards.",
+      "For potted plants, repot into fresh sterile potting mix and a disinfected pot, trimming away dark, damaged roots.",
+      "Avoid overwatering — the fungus loves wet soil.",
+      "If the whole plant collapses, discard plant and soil together; don't reuse the soil."
+    ]
+  },
+  "sooty-mold": {
+    "name": "Sooty mold",
+    "explanation": "A black, soot-like coating that grows on the sugary droppings of sap-sucking pests (aphids, scale, whiteflies). The mold itself is harmless — the pests are the real problem.",
+    "steps": [
+      "Look for the pests producing the sticky residue: check under leaves and along stems.",
+      "Treat the pest first (see the matching pest plan in this app).",
+      "Wipe the black coating off leaves with a soft, damp cloth.",
+      "Once the pests are gone, the mold won't return."
+    ]
+  },
+  "bacterial-leaf-spot": {
+    "name": "Bacterial leaf spot",
+    "explanation": "Bacteria cause dark, water-soaked spots, often with yellow halos, that may look greasy or angular between veins. Spreads in wet conditions.",
+    "steps": [
+      "Remove affected leaves with clean scissors; disinfect blades afterwards.",
+      "Keep foliage dry — water the soil only, never mist an infected plant.",
+      "Isolate the plant from close neighbors.",
+      "Improve airflow and avoid handling wet plants.",
+      "Copper-based products can slow spread — follow the product label. Badly infected plants are best discarded."
+    ]
+  },
+  "mosaic-virus": {
+    "name": "Mosaic virus",
+    "explanation": "A viral infection causing mottled yellow-green patterns, distorted growth, or streaked leaves. There is no cure for plant viruses.",
+    "steps": [
+      "Isolate the plant immediately — viruses spread by touch and by sap-sucking insects.",
+      "Wash your hands and disinfect any tools that touched the plant.",
+      "Control pests like aphids that carry viruses between plants.",
+      "A mildly affected plant can live on, but it stays infectious. If you have many plants, discarding it is the safest choice.",
+      "Do not propagate from an infected plant."
+    ]
+  },
+  "spider-mites": {
+    "name": "Spider mites",
+    "explanation": "Tiny sap-sucking mites, almost invisible, that cause fine pale speckling on leaves and delicate webbing between stems. They explode in warm, dry air.",
+    "steps": [
+      "Isolate the plant — mites travel to neighbors easily.",
+      "Shower the whole plant with lukewarm water, especially the undersides of leaves.",
+      "Wipe leaves down and repeat the shower every few days for two weeks.",
+      "Raise humidity around the plant; mites hate moist air.",
+      "For stubborn infestations, consider an insecticidal soap or horticultural oil — follow the product label — covering both sides of every leaf."
+    ]
+  },
+  "aphids": {
+    "name": "Aphids",
+    "explanation": "Small green, black or white soft-bodied insects clustering on new shoots and buds, sucking sap and leaving sticky residue.",
+    "steps": [
+      "Rinse them off with a firm spray of water — repeat every couple of days.",
+      "Squish small clusters by hand (gloves help).",
+      "Cut off shoots that are completely covered.",
+      "If they keep returning, consider an insecticidal soap — follow the product label.",
+      "Check nearby plants; aphids spread quickly."
+    ]
+  },
+  "mealybugs": {
+    "name": "Mealybugs",
+    "explanation": "White, cottony insects hiding in leaf joints and under leaves, sucking sap and weakening the plant.",
+    "steps": [
+      "Isolate the plant.",
+      "Dab each visible bug with a cotton swab dipped in rubbing alcohol.",
+      "Check hidden spots: leaf joints, under leaves, along stems, even the pot rim.",
+      "Repeat weekly for at least a month — eggs keep hatching.",
+      "For heavy infestations, consider an insecticidal soap or horticultural oil — follow the product label."
+    ]
+  },
+  "scale-insects": {
+    "name": "Scale insects",
+    "explanation": "Small brown or tan bumps stuck to stems and leaf undersides that don't move. Under each shell an insect is sucking sap, leaving sticky residue.",
+    "steps": [
+      "Isolate the plant.",
+      "Scrape off every bump you can find with a fingernail or old toothbrush.",
+      "Wipe stems and leaves with a cloth dipped in soapy water or diluted rubbing alcohol.",
+      "Repeat checks weekly — young scale crawlers are nearly invisible.",
+      "For persistent cases, consider horticultural oil — follow the product label — which smothers the shells."
+    ]
+  },
+  "thrips": {
+    "name": "Thrips",
+    "explanation": "Slender, fast-moving insects that rasp leaf surfaces, leaving silvery streaks, tiny black dots, and deformed new growth.",
+    "steps": [
+      "Isolate the plant and shower it thoroughly, including leaf undersides.",
+      "Remove badly damaged leaves and flowers where thrips breed.",
+      "Hang blue or yellow sticky traps near the plant to catch the flying adults.",
+      "Treat with insecticidal soap or horticultural oil — follow the product label — repeating weekly for 3–4 weeks to break the life cycle."
+    ]
+  },
+  "whiteflies": {
+    "name": "Whiteflies",
+    "explanation": "Tiny white moth-like insects that flutter up in a cloud when the plant is disturbed, sucking sap from leaf undersides.",
+    "steps": [
+      "Isolate the plant.",
+      "Hang yellow sticky traps just above the plant — adults fly straight into them.",
+      "Rinse the undersides of leaves with water every few days to remove eggs and larvae.",
+      "Consider an insecticidal soap — follow the product label — applied to leaf undersides, weekly for several weeks."
+    ]
+  },
+  "fungus-gnats": {
+    "name": "Fungus gnats",
+    "explanation": "Small dark flies hovering around the soil. The flies are harmless but their larvae in constantly-moist soil can nibble roots.",
+    "steps": [
+      "Let the top 3–5 cm (1–2 in) of soil dry out completely between waterings — this kills most larvae.",
+      "Use yellow sticky traps laid flat near the soil to catch adults.",
+      "Water from below (into the saucer, briefly) so the soil surface stays dry.",
+      "For stubborn cases, a layer of sand or fine gravel on the soil stops egg-laying."
+    ]
+  },
+  "leaf-miners": {
+    "name": "Leaf miners",
+    "explanation": "Larvae tunneling inside leaves, leaving winding pale trails or blotches visible from above.",
+    "steps": [
+      "Pick off and trash every leaf with visible trails — the larva is inside.",
+      "Check the plant weekly for new trails and remove them promptly.",
+      "Yellow sticky traps catch the egg-laying adult flies.",
+      "Sprays rarely reach the larvae inside leaves, so removal is the main treatment."
+    ]
+  },
+  "caterpillars": {
+    "name": "Caterpillars",
+    "explanation": "Moth or butterfly larvae chewing holes in leaves, often hiding on leaf undersides or in rolled leaves, leaving dark droppings behind.",
+    "steps": [
+      "Inspect the plant (evenings are best) and remove caterpillars by hand.",
+      "Check rolled or webbed leaves — pests often hide inside; remove those leaves.",
+      "Clean up droppings and damaged foliage.",
+      "For repeated outdoor infestations, consider a Bt-based biological caterpillar control — follow the product label."
+    ]
+  },
+  "slugs-snails": {
+    "name": "Slugs & snails",
+    "explanation": "Night feeders that chew ragged holes in leaves and leave shiny slime trails on plants and pots.",
+    "steps": [
+      "Go out after dark with a flashlight and collect them by hand.",
+      "Remove hiding spots: boards, dense ground cover and debris near the plant.",
+      "Surround pots with a copper tape barrier — slugs won't cross it.",
+      "Set a shallow dish of beer level with the soil; slugs crawl in and drown.",
+      "If using slug pellets, choose pet-safe iron-phosphate ones — follow the product label."
+    ]
+  },
+  "senescence": {
+    "name": "Natural leaf aging",
+    "explanation": "Good news: this is usually not a disease. Older leaves naturally yellow and drop as the plant redirects energy to new growth.",
+    "steps": [
+      "Check that the yellowing is limited to the oldest, lowest leaves — that's the normal pattern.",
+      "Trim yellow leaves off at the base with clean scissors if they bother you.",
+      "Keep up normal watering and light — no treatment needed.",
+      "If many young leaves yellow at once, rescan: that points to watering or nutrient issues instead."
+    ]
+  },
+  "mechanical-damage": {
+    "name": "Physical damage",
+    "explanation": "Torn, bruised or broken leaves and stems from handling, pets, wind or falls. Damage doesn't heal, but the plant grows past it.",
+    "steps": [
+      "Trim badly torn leaves and broken stems cleanly with sharp scissors.",
+      "Move the plant somewhere it won't be brushed, chewed or knocked over.",
+      "Keep care consistent — a damaged plant recovers through new growth.",
+      "Watch the wounds for a week; if any turn dark and soft, treat as a possible infection."
+    ]
+  },
+  "generic-fungus": {
+    "name": "Fungal infection",
+    "explanation": "The photo shows signs of a fungal problem, though the exact species isn't clear. Most leaf fungi respond to the same core care.",
+    "steps": [
+      "Remove clearly affected leaves and trash them — don't compost.",
+      "Keep the foliage dry: water the soil, not the leaves, ideally in the morning.",
+      "Improve airflow and avoid crowding plants together.",
+      "If it keeps spreading after 1–2 weeks, consider a broad-spectrum commercial fungicide — follow the product label.",
+      "Rescan in a week to track whether it's improving."
+    ]
+  },
+  "generic-pests": {
+    "name": "Pest infestation",
+    "explanation": "The photo shows signs of insect pests, though the exact species isn't clear. Start with these safe, universal steps.",
+    "steps": [
+      "Isolate the plant from your other plants.",
+      "Shower the whole plant with lukewarm water, especially the undersides of leaves.",
+      "Inspect closely with your phone flashlight: check leaf joints, undersides and the soil surface, and remove anything you find.",
+      "Wipe leaves with a soft cloth and mild soapy water.",
+      "Repeat every few days for two weeks, and rescan to identify the pest more precisely."
+    ]
+  },
+  "generic": {
+    "name": "General plant first aid",
+    "explanation": "We spotted a problem but couldn't match it to a specific cause. These universal steps stabilize most struggling plants while you investigate.",
+    "steps": [
+      "Check the soil: bone-dry means water deeply; soggy means hold off and let it dry.",
+      "Give the plant bright, indirect light — not harsh direct sun.",
+      "Remove clearly dead or dying leaves with clean scissors.",
+      "Hold off on fertilizer until the plant looks stable again.",
+      "Rescan in a few days with a close-up of the affected leaves in good light."
+    ]
+  }
+}

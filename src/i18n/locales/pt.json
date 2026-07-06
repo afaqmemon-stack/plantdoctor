@@ -58,7 +58,11 @@
     "title": "Escaneie sua planta",
     "framingGuide": "Preencha o quadro com as folhas afetadas",
     "takePhoto": "Tirar foto",
-    "pickFromLibrary": "Escolher da galeria"
+    "pickFromLibrary": "Escolher da galeria",
+    "permissionTitle": "Acesso à câmera necessário",
+    "permissionBody": "O {{appName}} precisa da câmera para fotografar sua planta. Você também pode escolher uma foto da galeria.",
+    "openSettings": "Abrir Ajustes",
+    "processing": "Preparando a foto…"
   },
   "analyzing": {
     "message1": "Examinando as folhas…",

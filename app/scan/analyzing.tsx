@@ -1,39 +1,92 @@
-import React, { useEffect, useState } from 'react';
-import { ActivityIndicator, StyleSheet, View } from 'react-native';
-import { useLocalSearchParams, useRouter } from 'expo-router';
+import React, { useEffect, useRef, useState } from 'react';
+import { ActivityIndicator, Alert, StyleSheet, View } from 'react-native';
+import { useRouter } from 'expo-router';
 import { useTranslation } from 'react-i18next';
 
+import { plantAnalysisProvider } from '../../src/api/plantAnalysis';
+import { AnalysisError } from '../../src/api/plantAnalysis/types';
 import { AppText } from '../../src/components/AppText';
 import { Screen } from '../../src/components/Screen';
+import { getDeviceId } from '../../src/lib/deviceId';
 import { useAppStore } from '../../src/state/useAppStore';
+import { useScanStore } from '../../src/state/useScanStore';
 import { colors, spacing } from '../../src/theme/tokens';
 
 const MESSAGE_KEYS = ['analyzing.message1', 'analyzing.message2', 'analyzing.message3'] as const;
-const MESSAGE_INTERVAL_MS = 1500;
-/** Phase 0 fakes the proxy round-trip; Phase 1 replaces this with the real call. */
-const FAKE_ANALYSIS_MS = 4500;
+const MESSAGE_INTERVAL_MS = 1800;
+/** Keep the animated state on screen ≥3s even if the API answers faster. */
+const MIN_DISPLAY_MS = 3000;
 
 export default function Analyzing() {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
   const router = useRouter();
-  const { mode } = useLocalSearchParams<{ mode?: string }>();
-  const recordScanUsed = useAppStore((s) => s.recordScanUsed);
   const [messageIndex, setMessageIndex] = useState(0);
+  const startedRef = useRef(false);
 
   useEffect(() => {
     const rotate = setInterval(
       () => setMessageIndex((i) => (i + 1) % MESSAGE_KEYS.length),
       MESSAGE_INTERVAL_MS,
     );
-    const finish = setTimeout(() => {
-      recordScanUsed();
-      router.replace({ pathname: '/scan/result', params: { mode } });
-    }, FAKE_ANALYSIS_MS);
-    return () => {
-      clearInterval(rotate);
-      clearTimeout(finish);
+    return () => clearInterval(rotate);
+  }, []);
+
+  useEffect(() => {
+    // Guard against double-run (StrictMode / re-render): one scan, one API call.
+    if (startedRef.current) return;
+    startedRef.current = true;
+
+    const { mode, imageBase64, setResult, setError } = useScanStore.getState();
+    const { recordScanUsed, setFreeScansUsed } = useAppStore.getState();
+
+    // Deep-linked here without a photo: nothing to analyze.
+    if (!imageBase64) {
+      router.replace('/(tabs)');
+      return;
+    }
+
+    const run = async () => {
+      const minDelay = new Promise((resolve) => setTimeout(resolve, MIN_DISPLAY_MS));
+      const deviceId = await getDeviceId();
+      const [result] = await Promise.all([
+        plantAnalysisProvider.analyze({
+          imageBase64,
+          mode,
+          deviceId,
+          language: i18n.language,
+        }),
+        minDelay,
+      ]);
+
+      setResult(result);
+      if (result.scansUsed !== undefined) {
+        setFreeScansUsed(result.scansUsed); // server count is authoritative
+      } else {
+        recordScanUsed(); // mock mode: local mirror only
+      }
+      router.replace('/scan/result');
     };
-  }, [mode, recordScanUsed, router]);
+
+    run().catch((err: unknown) => {
+      const code = err instanceof AnalysisError ? err.code : 'server';
+      setError(code);
+
+      if (code === 'limit_reached') {
+        // Server says the free tier is spent — straight to the paywall.
+        router.replace('/paywall');
+        return;
+      }
+      const messageKey =
+        code === 'network'
+          ? 'errors.noNetwork'
+          : code === 'unreadable_photo'
+            ? 'errors.blurryPhoto'
+            : 'errors.generic';
+      Alert.alert(t('common.appName'), t(messageKey), [
+        { text: t('common.back'), onPress: () => router.back() },
+      ]);
+    });
+  }, [i18n.language, router, t]);
 
   return (
     <Screen scroll={false}>

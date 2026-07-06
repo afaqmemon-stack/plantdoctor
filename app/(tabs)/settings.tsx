@@ -4,9 +4,11 @@ import Constants from 'expo-constants';
 import { Ionicons } from '@expo/vector-icons';
 import { useTranslation } from 'react-i18next';
 
+import { plantAnalysisProvider } from '../../src/api/plantAnalysis';
 import { AppText } from '../../src/components/AppText';
 import { Screen } from '../../src/components/Screen';
 import { SUPPORT_EMAIL } from '../../src/config/appConfig';
+import { clearDeviceId, getDeviceId } from '../../src/lib/deviceId';
 import { SUPPORTED_LANGUAGES, SupportedLanguage } from '../../src/i18n';
 import { useAppStore } from '../../src/state/useAppStore';
 import { colors, radii, spacing } from '../../src/theme/tokens';
@@ -65,8 +67,18 @@ export default function Settings() {
       {
         text: t('settings.deleteDataConfirm'),
         style: 'destructive',
-        // Phase 1 adds the proxy call to forget the anonymous device ID.
-        onPress: () => resetAllData(),
+        onPress: async () => {
+          try {
+            const deviceId = await getDeviceId();
+            await plantAnalysisProvider.forgetDevice(deviceId);
+          } catch {
+            // Server cleanup is best-effort; local wipe must not be blocked
+            // by a network hiccup. The orphaned server row holds only an
+            // unlinkable random id + a scan count.
+          }
+          await clearDeviceId();
+          resetAllData();
+        },
       },
     ]);
   };

@@ -58,7 +58,11 @@
     "title": "Scannez votre plante",
     "framingGuide": "Remplissez le cadre avec les feuilles atteintes",
     "takePhoto": "Prendre une photo",
-    "pickFromLibrary": "Choisir dans la photothèque"
+    "pickFromLibrary": "Choisir dans la photothèque",
+    "permissionTitle": "Accès à l'appareil photo requis",
+    "permissionBody": "{{appName}} a besoin de l'appareil photo pour photographier votre plante. Vous pouvez aussi choisir une photo de votre photothèque.",
+    "openSettings": "Ouvrir Réglages",
+    "processing": "Préparation de la photo…"
   },
   "analyzing": {
     "message1": "Examen des feuilles…",

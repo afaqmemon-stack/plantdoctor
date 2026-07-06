@@ -30,8 +30,19 @@ export const REVENUECAT = {
 } as const;
 
 /**
- * Mock mode: when true, the scan pipeline returns canned results instead of
- * calling the analysis proxy. Lets us develop/test UI without burning
- * Plant.id credits. Wired up in Phase 1.
+ * Analysis proxy (Supabase Edge Function). Set via .env / EAS secrets:
+ *   EXPO_PUBLIC_ANALYSIS_PROXY_URL=https://<project-ref>.supabase.co/functions/v1/analyze-plant
+ *   EXPO_PUBLIC_SUPABASE_ANON_KEY=<anon key>
+ * The anon key is safe to ship (it's a public client key); the Plant.id
+ * API key lives ONLY on the server as an edge-function secret.
  */
-export const MOCK_ANALYSIS = true;
+export const ANALYSIS_PROXY_URL = process.env.EXPO_PUBLIC_ANALYSIS_PROXY_URL ?? '';
+export const SUPABASE_ANON_KEY = process.env.EXPO_PUBLIC_SUPABASE_ANON_KEY ?? '';
+
+/**
+ * Mock mode: canned scan results instead of calling the proxy — UI is fully
+ * testable without burning Plant.id credits. Automatically on when the proxy
+ * isn't configured; can be forced on with EXPO_PUBLIC_MOCK_ANALYSIS=true.
+ */
+export const MOCK_ANALYSIS =
+  process.env.EXPO_PUBLIC_MOCK_ANALYSIS === 'true' || !ANALYSIS_PROXY_URL;

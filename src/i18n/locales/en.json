@@ -58,7 +58,11 @@
     "title": "Scan your plant",
     "framingGuide": "Fill the frame with the affected leaves",
     "takePhoto": "Take photo",
-    "pickFromLibrary": "Choose from library"
+    "pickFromLibrary": "Choose from library",
+    "permissionTitle": "Camera access needed",
+    "permissionBody": "{{appName}} needs the camera to photograph your plant. You can also pick a photo from your library instead.",
+    "openSettings": "Open Settings",
+    "processing": "Preparing photo…"
   },
   "analyzing": {
     "message1": "Examining leaves…",

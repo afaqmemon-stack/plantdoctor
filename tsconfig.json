@@ -2,5 +2,8 @@
   "extends": "expo/tsconfig.base",
   "compilerOptions": {
     "strict": true
-  }
+  },
+  // supabase/functions/* is Deno code (checked by `supabase functions deploy`,
+  // not by this tsconfig).
+  "exclude": ["node_modules", "supabase"]
 }

@@ -58,7 +58,11 @@
     "title": "Pflanze scannen",
     "framingGuide": "Fülle den Rahmen mit den betroffenen Blättern",
     "takePhoto": "Foto aufnehmen",
-    "pickFromLibrary": "Aus Mediathek wählen"
+    "pickFromLibrary": "Aus Mediathek wählen",
+    "permissionTitle": "Kamerazugriff erforderlich",
+    "permissionBody": "{{appName}} braucht die Kamera, um deine Pflanze zu fotografieren. Du kannst stattdessen auch ein Foto aus der Mediathek wählen.",
+    "openSettings": "Einstellungen öffnen",
+    "processing": "Foto wird vorbereitet…"
   },
   "analyzing": {
     "message1": "Blätter werden untersucht…",

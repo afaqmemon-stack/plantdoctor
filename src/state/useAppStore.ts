@@ -28,6 +28,8 @@ interface AppState {
   completeOnboarding: () => void;
   setQuizAnswer: (key: keyof QuizAnswers, value: string) => void;
   recordScanUsed: () => void;
+  /** Sync the local mirror to the server's authoritative count. */
+  setFreeScansUsed: (count: number) => void;
   setPro: (isPro: boolean) => void;
   resetAllData: () => void;
 }
@@ -44,6 +46,7 @@ export const useAppStore = create<AppState>()(
       setQuizAnswer: (key, value) =>
         set((s) => ({ quizAnswers: { ...s.quizAnswers, [key]: value } })),
       recordScanUsed: () => set((s) => ({ freeScansUsed: s.freeScansUsed + 1 })),
+      setFreeScansUsed: (count) => set({ freeScansUsed: count }),
       setPro: (isPro) => set({ isPro }),
       resetAllData: () =>
         set({
